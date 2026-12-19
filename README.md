@@ -6,7 +6,7 @@
 **Файлы:**
 * `notebook/hr_analytics.ipynb` — вторая версия: выполненная тетрадь с нумерованными разделами и проверкой метрик (все числа ниже взяты из неё); PDF-копия: `notebook/hr_analytics.pdf`.
 * `Notes.md` — статья-заметка «4 инсайта»; тексты и цифры пересчитаны по данным 19.12.2026.
-* `archive/` — исходная учебная тетрадка до исправлений (см. раздел «Архив» ниже).
+* `archive/` — исходные тетрадка, заметки и описание до исправлений (см. раздел «Архив» ниже).
 * Данные (файлы Практикума `train_job_satisfaction_rate.csv`, `test_features.csv`, `test_target_job_satisfaction_rate.csv`, `train_quit.csv`, `test_target_quit.csv`) в репозиторий не входят: тетрадь берёт их из `/datasets`, из папки `data` рядом с ней (или из переменной окружения `HR_DATA_DIR`) либо скачивает по открытой ссылке Практикума. Случайное состояние зафиксировано (`RANDOM_STATE = 42`).
 
 ---
@@ -51,4 +51,4 @@
 
 ## Архив
 
-Исходная учебная версия (Яндекс Практикум), до исправлений. Не обновлялась, оставлена для сравнения. Актуальная версия — [`notebook/hr_analytics.ipynb`](notebook/hr_analytics.ipynb). Исходная тетрадка: [`archive/hr_analytics_original.ipynb`](archive/hr_analytics_original.ipynb).
+Исходная учебная версия (Яндекс Практикум), до исправлений. Не обновлялась, оставлена для сравнения. Актуальная версия — [`notebook/hr_analytics.ipynb`](notebook/hr_analytics.ipynb). В папке [`archive/`](archive/) — исходная тетрадка, исходные заметки `Notes_original.md` и исходное описание `README_original.md`.
